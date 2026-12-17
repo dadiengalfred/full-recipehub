@@ -3,5 +3,5 @@
 /server/.env
 /client/.env
 /client/src/common/data.js
-config.bat
 node_modules
+.env
